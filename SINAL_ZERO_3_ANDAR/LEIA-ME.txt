@@ -1,0 +1,32 @@
+SINAL ZERO — EDIÇÃO EXPANDIDA (3 ANDARES)
+
+COMO ABRIR
+1. Extraia a pasta SINAL_ZERO_3_ANDAR do ZIP.
+2. Abra o arquivo index.html no navegador (Chrome ou Edge).
+3. Se o navegador bloquear algum recurso local, execute a pasta com um servidor local simples.
+
+CONTROLES
+WASD ou setas: mover
+J: atacar (segure para carregar o golpe)
+K: esquivar
+E: interagir
+I: mochila
+L: usar item de cura
+M: mapa
+ESC: pausa
+
+O QUE FOI ALTERADO
+- Escola expandida para três pisos, com mapa maior (56 x 40 blocos) e novas salas.
+- Terceiro piso: Arquivo Morto, Sala de Música, Observatório, Depósito, Laboratório de Frequência, Sala dos Espelhos, Sala do Relógio, Central de Sinal, Sala Oculta e Varanda.
+- Novos monstros pixel art: Zelador sem Rosto, Enxame de Provas, Sentinela de Vidro, Eco do Corredor e Ponteiro Vivo.
+- Novas habilidades inimigas: pulso circular, disparo em leque e investidas com aviso visual.
+- Mais vida para inimigos e chefes; dano básico do jogador reduzido e intervalo entre ataques aumentado.
+- Uniformes escolares nos sprites dos alunos.
+- Novos puzzles: dedução de senha, sequência de espelhos e circuito de disjuntores; os puzzles antigos continuam.
+- Nova progressão para desbloquear a Ala Restrita e desligar o SINAL ZERO.
+
+IMPORTANTE SOBRE OS ARQUIVOS
+O ui.js original não veio entre os arquivos anexados nesta conversa. Para que o projeto fique completo, incluí uma implementação de interface compatível com as chamadas usadas pelo jogo (menus, diálogos, inventário, mapa, pausa e puzzles). O audio.js original foi recuperado do arquivo do projeto disponível na Biblioteca.
+
+SAVE
+O progresso é salvo no armazenamento local do navegador. Para começar uma campanha limpa, apague o save do SINAL ZERO no armazenamento do navegador ou escolha NOVO JOGO.
